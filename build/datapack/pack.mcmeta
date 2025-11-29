@@ -1,0 +1,15 @@
+{
+	"pack": {
+		"pack_format": 88,
+		"description": "StewBeet Smithed Direct [1.0.0] by Stoupy51",
+		"min_format": [
+			88,
+			0
+		],
+		"max_format": [
+			1000,
+			0
+		]
+	},
+	"id": "stewbeet_smithed_direct"
+}
