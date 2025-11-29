@@ -1,0 +1,15 @@
+{
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "stewbeet_smithed_direct:item/smart_ore_generation_dark"
+	},
+	"display": {
+		"ground": {
+			"scale": [
+				1.69,
+				1.69,
+				1.69
+			]
+		}
+	}
+}

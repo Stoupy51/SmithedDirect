@@ -1,0 +1,40 @@
+{
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:command_block",
+					"functions": [
+						{
+							"function": "minecraft:set_components",
+							"components": {
+								"minecraft:max_stack_size": 1,
+								"minecraft:item_model": "stewbeet_smithed_direct:noise",
+								"minecraft:item_name": {
+									"translate": "stewbeet_smithed_direct.noise"
+								},
+								"minecraft:lore": [
+									[
+										"",
+										{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},
+										{"translate": "stewbeet_smithed_direct","italic": true,"color": "blue"}
+									]
+								],
+								"minecraft:custom_data": {
+									"stewbeet_smithed_direct": {
+										"noise": true
+									},
+									"smithed": {
+										"ignore": {"functionality": true,"crafting": true}
+									}
+								}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

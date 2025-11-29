@@ -1,0 +1,15 @@
+{
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "stewbeet_smithed_direct:item/kore"
+	},
+	"display": {
+		"ground": {
+			"scale": [
+				3.38,
+				1.69,
+				1.69
+			]
+		}
+	}
+}

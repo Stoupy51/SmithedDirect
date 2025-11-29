@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/painting",
+	"textures": {
+		"layer0": "stewbeet_smithed_direct:item/code_painting"
+	}
+}

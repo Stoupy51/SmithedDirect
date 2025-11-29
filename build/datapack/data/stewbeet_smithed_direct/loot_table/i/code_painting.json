@@ -1,0 +1,40 @@
+{
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:painting",
+					"functions": [
+						{
+							"function": "minecraft:set_components",
+							"components": {
+								"minecraft:item_model": "stewbeet_smithed_direct:code_painting",
+								"minecraft:item_name": {
+									"translate": "stewbeet_smithed_direct.code_painting"
+								},
+								"minecraft:lore": [
+									[
+										"",
+										{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},
+										{"translate": "stewbeet_smithed_direct","italic": true,"color": "blue"}
+									]
+								],
+								"minecraft:custom_data": {
+									"stewbeet_smithed_direct": {
+										"code_painting": true
+									},
+									"smithed": {
+										"ignore": {"functionality": true,"crafting": true}
+									}
+								},
+								"minecraft:painting/variant": "stewbeet_smithed_direct:code_painting"
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

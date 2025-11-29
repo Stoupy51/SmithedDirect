@@ -1,0 +1,378 @@
+{
+	"code_painting": {
+		"id": "minecraft:painting",
+		"painting_data": {"width": 5,"height": 3},
+		"item_model": "stewbeet_smithed_direct:code_painting",
+		"item_name": {"text": "Code Painting"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"code_painting": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"beet": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:beet",
+		"item_name": {"text": "Beet"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"beet": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"bookshelf": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:bookshelf",
+		"item_name": {"text": "Bookshelf"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"bookshelf": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"cauldron_concrete_powder": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:cauldron_concrete_powder",
+		"item_name": {"text": "Cauldron Concrete Powder"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"cauldron_concrete_powder": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"common_signals": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:common_signals",
+		"item_name": {"text": "Common Signals"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"common_signals": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"furnace_nbt_recipes": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:furnace_nbt_recipes",
+		"item_name": {"text": "Furnace Nbt Recipes"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"furnace_nbt_recipes": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"gm4": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:gm4",
+		"item_name": {"text": "Gm4"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"gm4": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"gold_ball": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:gold_ball",
+		"item_name": {"text": "Gold Ball"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"gold_ball": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"jmc": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:jmc",
+		"item_name": {"text": "Jmc"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"jmc": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"kore": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:kore",
+		"item_name": {"text": "Kore"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"kore": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"life_steal": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:life_steal",
+		"item_name": {"text": "Life Steal"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"life_steal": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"model_resolver": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:model_resolver",
+		"item_name": {"text": "Model Resolver"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"model_resolver": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"more_apples": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:more_apples",
+		"item_name": {"text": "More Apples"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"more_apples": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"noise": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:noise",
+		"item_name": {"text": "Noise"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"noise": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"random_mob_sizes": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:random_mob_sizes",
+		"item_name": {"text": "Random Mob Sizes"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"random_mob_sizes": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"sheepwars": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:sheepwars",
+		"item_name": {"text": "Sheepwars"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"sheepwars": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"shopping_kart": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:shopping_kart",
+		"item_name": {"text": "Shopping Kart"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"shopping_kart": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"simplenergy": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:simplenergy",
+		"item_name": {"text": "Simplenergy"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"simplenergy": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"smart_ore_generation": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:smart_ore_generation",
+		"item_name": {"text": "Smart Ore Generation"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"smart_ore_generation": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"smithed": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:smithed",
+		"item_name": {"text": "Smithed"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"smithed": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"stardust_fragment": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:stardust_fragment",
+		"item_name": {"text": "Stardust Fragment"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"stardust_fragment": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"stewbeet": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:stewbeet",
+		"item_name": {"text": "Stewbeet"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"stewbeet": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"survisland": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:survisland",
+		"item_name": {"text": "Survisland"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"survisland": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"the_shulker_box": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:the_shulker_box",
+		"item_name": {"text": "The Shulker Box"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"the_shulker_box": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"beet_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:beet_dark",
+		"item_name": {"text": "Beet Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"beet_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"bookshelf_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:bookshelf_dark",
+		"item_name": {"text": "Bookshelf Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"bookshelf_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"cauldron_concrete_powder_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:cauldron_concrete_powder_dark",
+		"item_name": {"text": "Cauldron Concrete Powder Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"cauldron_concrete_powder_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"common_signals_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:common_signals_dark",
+		"item_name": {"text": "Common Signals Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"common_signals_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"furnace_nbt_recipes_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:furnace_nbt_recipes_dark",
+		"item_name": {"text": "Furnace Nbt Recipes Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"furnace_nbt_recipes_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"gm4_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:gm4_dark",
+		"item_name": {"text": "Gm4 Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"gm4_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"gold_ball_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:gold_ball_dark",
+		"item_name": {"text": "Gold Ball Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"gold_ball_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"jmc_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:jmc_dark",
+		"item_name": {"text": "Jmc Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"jmc_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"kore_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:kore_dark",
+		"item_name": {"text": "Kore Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"kore_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"life_steal_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:life_steal_dark",
+		"item_name": {"text": "Life Steal Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"life_steal_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"model_resolver_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:model_resolver_dark",
+		"item_name": {"text": "Model Resolver Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"model_resolver_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"more_apples_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:more_apples_dark",
+		"item_name": {"text": "More Apples Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"more_apples_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"noise_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:noise_dark",
+		"item_name": {"text": "Noise Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"noise_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"random_mob_sizes_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:random_mob_sizes_dark",
+		"item_name": {"text": "Random Mob Sizes Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"random_mob_sizes_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"sheepwars_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:sheepwars_dark",
+		"item_name": {"text": "Sheepwars Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"sheepwars_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"shopping_kart_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:shopping_kart_dark",
+		"item_name": {"text": "Shopping Kart Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"shopping_kart_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"simplenergy_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:simplenergy_dark",
+		"item_name": {"text": "Simplenergy Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"simplenergy_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"smart_ore_generation_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:smart_ore_generation_dark",
+		"item_name": {"text": "Smart Ore Generation Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"smart_ore_generation_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"smithed_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:smithed_dark",
+		"item_name": {"text": "Smithed Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"smithed_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"stardust_fragment_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:stardust_fragment_dark",
+		"item_name": {"text": "Stardust Fragment Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"stardust_fragment_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"stewbeet_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:stewbeet_dark",
+		"item_name": {"text": "Stewbeet Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"stewbeet_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"survisland_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:survisland_dark",
+		"item_name": {"text": "Survisland Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"survisland_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	},
+	"the_shulker_box_dark": {
+		"id": "minecraft:command_block",
+		"max_stack_size": 1,
+		"item_model": "stewbeet_smithed_direct:the_shulker_box_dark",
+		"item_name": {"text": "The Shulker Box Dark"},
+		"lore": [["",{"text": "I","color": "white","italic": false,"font": "stewbeet_smithed_direct:icons"},{"text": " StewBeet Smithed Direct","italic": true,"color": "blue"}]],
+		"custom_data": {"stewbeet_smithed_direct": {"the_shulker_box_dark": true},"smithed": {"ignore": {"functionality": true,"crafting": true}}}
+	}
+}

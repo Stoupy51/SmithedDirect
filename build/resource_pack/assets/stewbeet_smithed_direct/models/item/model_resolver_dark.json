@@ -1,0 +1,15 @@
+{
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "stewbeet_smithed_direct:item/model_resolver_dark"
+	},
+	"display": {
+		"ground": {
+			"scale": [
+				4.105717674970344,
+				1.69,
+				1.69
+			]
+		}
+	}
+}

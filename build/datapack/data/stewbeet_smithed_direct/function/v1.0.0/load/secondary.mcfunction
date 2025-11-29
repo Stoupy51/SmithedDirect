@@ -8,6 +8,7 @@
 scoreboard objectives add stewbeet_smithed_direct.data dummy
 tag Stoupy51 add convention.debug
 
-# Confirm load
-function stewbeet_smithed_direct:v1.0.0/load/confirm_load
+# Check dependencies and wait for a player to connect (to get server version)
+function stewbeet_smithed_direct:v1.0.0/load/check_dependencies
+function stewbeet_smithed_direct:v1.0.0/load/valid_dependencies
 

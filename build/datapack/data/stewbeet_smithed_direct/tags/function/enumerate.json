@@ -1,5 +1,6 @@
 {
 	"values": [
+		"#stewbeet_smithed_direct:dependencies",
 		"stewbeet_smithed_direct:v1.0.0/load/enumerate"
 	]
 }

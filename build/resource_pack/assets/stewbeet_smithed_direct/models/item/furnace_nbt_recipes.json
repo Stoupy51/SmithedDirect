@@ -1,0 +1,15 @@
+{
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "stewbeet_smithed_direct:item/furnace_nbt_recipes"
+	},
+	"display": {
+		"ground": {
+			"scale": [
+				1.69,
+				1.69,
+				1.69
+			]
+		}
+	}
+}
